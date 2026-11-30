@@ -1,4 +1,5 @@
 # Amazon Quicky
+- **Project Demo**: [Amazon Quicky – Live Demo](https://hack-on-amazon-quicky-qkr1.vercel.app/)
 
 <div align="center">
   <img src="./public/playstore.png" alt="Amazon Quicky Logo" width="200" height="200" />
